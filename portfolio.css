@@ -1,0 +1,407 @@
+/* =========================
+   Global Settings
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:80px;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    min-height:100vh;
+}
+
+section{
+    padding:80px 20px;
+}
+
+section h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:40px;
+    color:#ff00ff;
+}
+
+/* =========================
+   Header
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 80px;
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#ff00ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff00ff;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:90vh;
+    padding:50px 80px;
+}
+
+.content{
+    max-width:600px;
+}
+
+.content h3{
+    font-size:30px;
+}
+
+.content h1{
+    font-size:60px;
+    margin:10px 0;
+}
+
+.content h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.content h2 span{
+    color:#ff00ff;
+}
+
+.content p{
+    margin:20px 0;
+    color:#cccccc;
+    line-height:1.8;
+}
+
+/* =========================
+   Social Icons
+========================= */
+
+.social-icons{
+    margin:25px 0;
+}
+
+.social-icons a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:45px;
+    height:45px;
+    border:2px solid #ff00ff;
+    border-radius:50%;
+    color:#ff00ff;
+    text-decoration:none;
+    margin-right:12px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    background:#ff00ff;
+    color:white;
+}
+
+/* =========================
+   Button
+========================= */
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    border:2px solid #ff00ff;
+    border-radius:30px;
+    text-decoration:none;
+    color:#ff00ff;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff00ff;
+    color:white;
+}
+
+/* =========================
+   Typing Effect
+========================= */
+
+.typing-text{
+    color:#ff00ff;
+    display:inline-block;
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:3px solid #ff00ff;
+    width:0;
+    animation:
+    typing 3s steps(18,end) forwards,
+    blink 0.8s infinite;
+}
+
+@keyframes typing{
+    from{
+        width:0;
+    }
+    to{
+        width:18ch;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+/* =========================
+   Profile Image
+========================= */
+
+.image-box{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    overflow:hidden;
+    box-shadow:
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff,
+    0 0 60px #ff00ff;
+}
+
+.image-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* =========================
+   About
+========================= */
+
+#about{
+    min-height:80vh;
+    padding-top:20px;
+}
+
+.about-box{
+    max-width:800px;
+    width:100%;
+    margin:auto;
+    text-align:center;
+    border:2px solid #ff00ff;
+    padding:35px;
+    border-radius:12px;
+    line-height:1.9;
+    transition:0.3s ease;
+}
+
+.about-box p{
+    color:#cccccc;
+    margin-bottom:20px;
+}
+
+.about-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #ff00ff;
+}
+
+/* =========================
+   Skills
+========================= */
+
+#skills{
+    min-height:90vh;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    gap:20px;
+    max-width:800px;
+    margin:auto;
+    margin-top:30px;
+}
+
+.skill-box{
+    border:2px solid #ff00ff;
+    padding:25px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.skill-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #ff00ff;
+    background:#ff00ff;
+    color:white;
+}
+
+/* =========================
+   Education
+========================= */
+
+#education{
+    padding:80px 20px;
+}
+
+.education-box{
+    max-width:700px;
+    width:100%;
+    margin:auto;
+    text-align:center;
+    border:2px solid #ff00ff;
+    padding:30px;
+    border-radius:12px;
+    line-height:1.8;
+    transition:0.3s ease;
+}
+
+.education-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #ff00ff;
+}
+
+/* =========================
+   Projects
+========================= */
+
+.projects-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.project-box{
+    width:300px;
+    min-height:250px;
+    border:2px solid #ff00ff;
+    border-radius:12px;
+    padding:20px;
+    transition:0.3s;
+}
+
+.project-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #ff00ff;
+}
+
+.project-box h3{
+    margin-bottom:15px;
+    color:#ff00ff;
+}
+
+.project-box p{
+    color:#cccccc;
+    line-height:1.7;
+}
+
+/* =========================
+   Contact
+========================= */
+
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#111;
+    color:#cccccc;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        text-align:center;
+        padding:20px;
+        gap:10px;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:8px;
+        font-size:14px;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .content h1{
+        font-size:36px;
+    }
+
+    .content h2{
+        font-size:20px;
+    }
+
+    .content h3{
+        font-size:24px;
+    }
+
+    .image-box{
+        width:220px;
+        height:220px;
+        margin-bottom:25px;
+    }
+
+    section{
+        padding:60px 20px;
+    }
+}
